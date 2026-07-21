@@ -1,0 +1,60 @@
+{
+  "intercept": -3.6113917621045104,
+  "features": [
+    {
+      "feature": "s17",
+      "label": "Ingreso anual del solicitante",
+      "coefficient": 0.12818031387825554,
+      "sign": "positiva",
+      "odds_ratio": 1.1367579574543578,
+      "unit": "por un aumento de 1 desviación estándar",
+      "interpretation": "Se asocia con mayores posibilidades estimadas de aprobación por un aumento de 1 desviación estándar, manteniendo constantes las demás variables."
+    },
+    {
+      "feature": "s45",
+      "label": "Gasto de vivienda sobre ingresos",
+      "coefficient": 0.1649643775338111,
+      "sign": "positiva",
+      "odds_ratio": 1.1793511065681883,
+      "unit": "por un aumento de 1 desviación estándar",
+      "interpretation": "Se asocia con mayores posibilidades estimadas de aprobación por un aumento de 1 desviación estándar, manteniendo constantes las demás variables."
+    },
+    {
+      "feature": "Ratio_Deuda_Ingreso_Real",
+      "label": "Obligaciones totales sobre ingresos",
+      "coefficient": -0.3304803119642749,
+      "sign": "negativa",
+      "odds_ratio": 0.718578508675785,
+      "unit": "por un aumento de 1 desviación estándar",
+      "interpretation": "Se asocia con menores posibilidades estimadas de aprobación por un aumento de 1 desviación estándar, manteniendo constantes las demás variables."
+    },
+    {
+      "feature": "Hombre",
+      "label": "Hombre (referencia: mujer)",
+      "coefficient": -0.15067937450893204,
+      "sign": "negativa",
+      "odds_ratio": 0.8601234319510307,
+      "unit": "categoría indicada frente a su categoría de referencia",
+      "interpretation": "Se asocia con menores posibilidades estimadas de aprobación categoría indicada frente a su categoría de referencia, manteniendo constantes las demás variables."
+    },
+    {
+      "feature": "Ds23a_2",
+      "label": "No casado (referencia: casado)",
+      "coefficient": 0.4375587300503669,
+      "sign": "positiva",
+      "odds_ratio": 1.5489212641867611,
+      "unit": "categoría indicada frente a su categoría de referencia",
+      "interpretation": "Se asocia con mayores posibilidades estimadas de aprobación categoría indicada frente a su categoría de referencia, manteniendo constantes las demás variables."
+    },
+    {
+      "feature": "Ds23a_3",
+      "label": "Separado (referencia: casado)",
+      "coefficient": -0.7256560416178585,
+      "sign": "negativa",
+      "odds_ratio": 0.48400693608316026,
+      "unit": "categoría indicada frente a su categoría de referencia",
+      "interpretation": "Se asocia con menores posibilidades estimadas de aprobación categoría indicada frente a su categoría de referencia, manteniendo constantes las demás variables."
+    }
+  ],
+  "note": "Los coeficientes son asociaciones estadísticas, no efectos causales. Los odds ratios numéricos corresponden a una desviación estándar por la estandarización."
+}

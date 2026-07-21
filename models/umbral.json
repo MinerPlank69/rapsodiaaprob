@@ -1,0 +1,8 @@
+{
+  "threshold": 0.03,
+  "criterion": "F1 máximo en predicciones OOF de 5 particiones; desempate por exactitud balanceada",
+  "selected_model": "unweighted",
+  "validation_f1": 0.07112068965517242,
+  "validation_balanced_accuracy": 0.5661047027506655,
+  "selection_reason": "Los candidatos quedaron prácticamente empatados en la puntuación principal (diferencia ≤ 0.010); se eligió el de menor Brier OOF para que la probabilidad mostrada conserve una escala interpretable."
+}
